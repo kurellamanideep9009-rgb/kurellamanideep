@@ -13,6 +13,12 @@
   - <a href="https://github.com/kurellamanideep9009-rgb/TaskManagerApi">Task Manager API</a>
     <br/>
     A secure REST API built with ASP.NET Core Web API, Entity Framework Core, SQL Server, Identity, JWT Authentication, Swagger, Logging, and Global Exception Handling.
+
+- <b>Angular UI Projects</b>
+  - <a href="https://github.com/kurellamanideep9009-rgb/SmartAskAI.Angular.UI">SmartAskAI Angular UI</a>
+    <br/>
+    A simple Angular frontend for SmartAskAI.Api with JWT login, protected AI question workspace, prompt style presets, browser-based recent history, Markdown-formatted AI answers, and optional web search mode.
+
 <h2>🛠️ Technical Skills:</h2>
 
 - <b>Languages:</b> C#, SQL, JavaScript, TypeScript
